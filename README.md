@@ -1,59 +1,55 @@
 # Grade 1 Creative Learning
 
-An educational resource repository designed to support creative learning among Grade 1 students through drawing, storytelling, clay modelling, collage, character design and introductory animation.
+An open, GitHub-ready starter repository for creative learning activities for Grade 1. It is inspired by the four themes in the *AniMedia School Grade 1 Workbook* (2017), but the lesson notes, activities, website code and templates in this repository are original starter materials.
 
-## Project Overview
+## Learning areas
 
-This repository provides teaching resources, practical activities, worksheets and creative exercises for young learners.
+1. **Animal Dwelling** — drawing animals and matching them with suitable homes.
+2. **Living and Non-living Things** — observing, sorting and modelling objects.
+3. **Super Heroes: People Who Help Us** — character drawing, picture sequencing and simple storytelling.
+4. **Sky** — day/night observation, collage and composition.
+5. **Animation Basics** — an optional extension introducing movement and frame-by-frame thinking.
 
-## Learning Projects
+## Repository map
 
-1. **Animal Dwelling** – Basic shape drawing, animal illustration and habitat recognition.
-2. **Living and Non-living Things** – Clay modelling and understanding objects around us.
-3. **Super Heroes** – Character illustration, storyboarding and comic strip creation.
-4. **Sky** – Day and night concepts, collage and colour composition.
-5. **Animation Basics** – Flipbook and frame-by-frame animation.
-6. **Character Design** – Basic character creation and facial expressions.
-7. **Stop Motion** – Introduction to object movement and stop-motion storytelling.
-8. **Digital Art** – Basic digital drawing and visual composition.
+```text
+grade-1-creative-learning/
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── 01-animal-dwelling/
+├── 02-living-non-living/
+├── 03-superheroes/
+├── 04-sky/
+├── 05-animation-basics/
+├── assessment/
+├── teacher-resources/
+└── website/
+```
 
-## Repository Contents
+Each project folder contains a short lesson plan and practical activity ideas. The `website` folder contains a small interactive learning page that can be published using GitHub Pages.
 
-- Lesson plans
-- Printable worksheets
-- Drawing references
-- Storyboarding templates
-- Creative activities
-- Animation exercises
-- Teacher resources
-- Assessment materials
+## Run the learning website locally
 
-## Learning Objectives
+Open `website/index.html` in a modern web browser. No installation or build tools are required.
 
-- Develop creativity and imagination.
-- Improve observation and visual communication.
-- Build basic drawing and design skills.
-- Encourage storytelling and sequential thinking.
-- Develop teamwork and problem-solving skills.
-- Introduce fundamental animation concepts.
+## Publish with GitHub Pages
 
-## Target Audience
+1. Create a new GitHub repository, for example `grade-1-creative-learning`.
+2. Upload the contents of this folder to the repository root.
+3. Open **Settings → Pages**.
+4. Under **Build and deployment**, select **Deploy from a branch**.
+5. Select the `main` branch and `/website` as the folder, then save.
 
-Grade 1 students, teachers and creative learning educators.
+GitHub Pages settings can change; if `/website` is not offered in the Pages menu, move or copy the website files to a `/docs` folder and select `/docs`.
 
-## Educational Approach
+## Copyright and classroom use
 
-Learning through practical activities, visual exploration, experimentation and creative expression.
+The source workbook is © AniMedia Publications (2017). This repository does not reproduce its scanned pages or original illustrations. Create or add only material you own, have permission to use, or that is clearly licensed for reuse. Check image, font and media licences before publishing. Do not upload identifiable student photographs or personal information without appropriate consent.
 
-## Contribution
+## Suggested next steps
 
-Teachers and educators are welcome to contribute original learning resources and educational activities.
-
-## Copyright
-
-Original resources in this repository should be credited to their respective creators. Third-party copyrighted materials are not included under this project's licensing unless explicitly permitted.
-
----
-
-**Project:** Grade 1 Creative Learning  
-**Focus:** Art, Design, Storytelling and Animation Education
+- Add original printable worksheets as PDF files.
+- Add teacher-created drawings and SVG assets with clear licences.
+- Add student work only where publication consent has been obtained.
+- Expand the assessment rubric for the age group and local curriculum.
