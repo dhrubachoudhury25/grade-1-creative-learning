@@ -1,6 +1,6 @@
 # Grade 1 Creative Learning
 
-An open, GitHub-ready starter repository for creative learning activities for Grade 1. It is inspired by the four themes in the *AniMedia School Grade 1 Workbook* (2017), but the lesson notes, activities, website code and templates in this repository are original starter materials.
+An open, GitHub-ready starter repository for creative learning activities for Grade 1. It is inspired by the four themes in the *AniMedia School Grade 1 Workbook*, but the lesson notes, activities, website code and templates in this repository are original starter materials.
 
 ## Learning areas
 
